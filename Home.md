@@ -1,0 +1,27 @@
+# 1 Introduction
+The European Office of Student Mobility (EOSM) have hired you after the old lady who was at your place leave. You must create a software for the EOSM which replace the old paper and simplify the process. The software will have Faculty Programme Administrator (FPA) which register their faculty. 
+Added value from this new software should be the ability to check as much statistics as possible, such as which countries, universities and faculties draw the most interest from students, what university has the most faculties in the system, what faculty has the most students registered in the system etc.
+
+## 1.1 Purpose
+The SRS document is intended for the future FPA of the software. It will be necessary for them to read this document and understand what they will be able to do and what they will not be able to do.
+
+## 1.2 Extent
+The solution addresses to student who wants to do erasmus and will have a software easy to use and to the Faculty Programme Administrators who will have all the informations at one place and not paper. The software name will be "School mobility" and will be at his first version when release : 1.0 .
+This is a completly new solution because now, students will be able to register on their computer, to change their data when they want, and avoid problems such as lose the registration paper. it will simplify the work of the FPA, they will now see the number of registered students for their faculty on the software, if students took enough ECTS, keep the documents online so less place use, find a student and his documents with a search bar...
+
+## 1.3Definitions, acronyms and abbreviations
+
+* FPA: Faculty Programme Administrators
+* EOSM: European Office of Student Mobility 
+* OS: Operating System
+
+## 1.4 References
+
+
+## 1.5 Document structure
+The rest of the document is a description of the software in 5 points.
+* 1- Introduction
+* 2-General description
+* 3- Functional requirements 
+* 4-Non-functional requirements
+* 5-Screenshots 
