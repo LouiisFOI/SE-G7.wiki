@@ -49,4 +49,7 @@ There will be 3 types of roles:
 * ### Students
 -The students will be able to apply to the faculty, to add their data 
 
-# Assumptions and dependency
+## 2.4 Limitations 
+The software will need to work constantly, it will be needed to be host on a server which is constantly active. It's better if you can host yourself the server to avoid problems like have the informations steal. The software will need to work in all faculties so it has to work everywhere in the world.
+
+## Assumptions and dependency
