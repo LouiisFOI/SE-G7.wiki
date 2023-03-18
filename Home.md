@@ -30,11 +30,12 @@ The rest of the document is a description of the software in 5 points.
 The software is not a part of another system. He is fully independant. It will not use any API or web services. The software will be created from the beginning.
 
 ## 2.2 Product features
-Functions:
-Register | This function will allow students to create an account to the software
+Functions: | Description of what the function will do:
 -|-
+Register | This function will allow students to create an account to the software
 Log in | This function will allow students to log on the software and have their documents and information.
 Apply for a faculty | This function will allow students to apply for a faculty
 Search a student | This function will allow FPA to search a student who applied and see his documents
 number of faculty in unversity | This function will tell how many faculty there is in a university
-
+Number of applied for a faculty | This function will tell how many students have applied for a faculty
+All document good | This function will tell if a student have gave all the documents required
