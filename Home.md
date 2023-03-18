@@ -39,3 +39,14 @@ Search a student | This function will allow FPA to search a student who applied 
 number of faculty in unversity | This function will tell how many faculty there is in a university
 Number of applied for a faculty | This function will tell how many students have applied for a faculty
 All document good | This function will tell if a student have gave all the documents required
+
+## 2.3 User characteristics
+There will be 3 types of roles:
+* ### Administrator 
+-The administrator will have the permissions: see all students registered and their informations, see all university faculties, edit data
+* ### FPA
+-The FPA will be able to see the students who applied in their university, their data, accept students or reject them
+* ### Students
+-The students will be able to apply to the faculty, to add their data 
+
+# Assumptions and dependency
