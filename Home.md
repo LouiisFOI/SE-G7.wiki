@@ -1,6 +1,4 @@
 # 1 Introduction
-The European Office of Student Mobility (EOSM) have hired you after the old lady who was at your place leave. You must create a software for the EOSM which replace the old paper and simplify the process. The software will have Faculty Programme Administrator (FPA) which register their faculty. 
-Added value from this new software should be the ability to check as much statistics as possible, such as which countries, universities and faculties draw the most interest from students, what university has the most faculties in the system, what faculty has the most students registered in the system etc.
 
 ## 1.1 Purpose
 The SRS document is intended for the future FPA of the software. It will be necessary for them to read this document and understand what they will be able to do and what they will not be able to do.
@@ -25,3 +23,13 @@ The rest of the document is a description of the software in 5 points.
 * 3- Functional requirements 
 * 4-Non-functional requirements
 * 5-Screenshots 
+
+# 2 General description
+
+## 2.1 Product perspective 
+The software is not a part of another system. He is fully independant. It will not use any API or web services. The software will be created from the beginning.
+
+## 2.2 Product features
+
+
+
