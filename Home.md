@@ -15,6 +15,7 @@ This is a completly new solution because now, students will be able to register 
 * OS: Operating System
 * API: Application Programming Interface
 * FR: Functional requirements
+* NFR: Non-functional requirements
 
 ## 1.4 References
 
@@ -143,7 +144,9 @@ For every faculty in a different country, the software will need to be translate
 The system will need to support multiple connections at the same time, and store the data of all the students. There will be no need of big performance, but mostly place for data.
 
 ## 4.4 Software execution and environment
+There's no requirements.
 
-
+## 4.5 Security and privacy
+The data of students must not be hacked. The FPA accounts need to be very secure and have to be well test during the test phase. Difficult password will be required.
 
 
