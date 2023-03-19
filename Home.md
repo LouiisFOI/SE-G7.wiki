@@ -4,7 +4,8 @@
 The SRS document is intended for the future FPA of the software. It will be necessary for them to read this document and understand what they will be able to do and what they will not be able to do.
 
 ## 1.2 Extent
-The solution addresses to student who wants to do erasmus and will have a software easy to use and to the Faculty Programme Administrators who will have all the informations at one place and not paper. The software name will be "School mobility" and will be at his first version when release : 1.0 .
+The solution addresses to student who wants to do erasmus and will have a software easy to use and to the Faculty Programme Administrators who will have all the informations at one place and not paper. 
+The software name will be "School mobility" and will be at his first version when release : 1.0 .
 This is a completly new solution because now, students will be able to register on their computer, to change their data when they want, and avoid problems such as lose the registration paper. it will simplify the work of the FPA, they will now see the number of registered students for their faculty on the software, if students took enough ECTS, keep the documents online so less place use, find a student and his documents with a search bar...
 
 ## 1.3 Definitions, acronyms and abbreviations
@@ -80,10 +81,52 @@ Source/Origin | Students
 Identifier | FR-03
 -|-
 Claim | The system will enable students to create report
-Explanation | Students 
-Verification method | 
-Priority [1-5] | 
-Source/Origin | 
+Explanation | Students can have problems or just question about the software. They need a tool to make report and only FPA or administrators can read it and answer it.
+Verification method | Log in as a student and try to make a report. The FPA can read it and answer and the student can read the answer.
+Priority [1-5] | 3
+Source/Origin | Student
+
+Identifier | FR-04
+-|-
+Claim | The system will enable to see which faculty or university draw the most interest to students
+Explanation | Statistics can be use to understand which faculty is attractive and which one is not, these statistics can be used to help them increase their attractivity.
+Verification method | Look at the number of students who have put a faculty in their wish list
+Priority [1-5] | 4
+Source/Origin | FPA
+
+Identifier | FR-05
+-|-
+Claim | the system will enable a student to log in and log out
+Explanation | The students will need to connect several times, they will therefore need a system of log in to recover their data every time they log. They will also be able to log out 
+Verification method | try to connect to the software with a student account, add some data, log out, log in and find if you're data have been saved.
+Priority [1-5] | 1
+Source/Origin | student, FPA
+
+Identifier | FR-06
+-|-
+Claim | the system will allow student to apply for a faculty 
+Explanation | The students have to chose 3 faculty and put them on their wishlist with a preference order. The system will have a document where the students will have to choose what is their wish 1, wish 2 and wish 3 on the list of all faculties to apply.
+Verification method | With a student test account, try to apply to some faculties, and then, with an FPA account of the faculty, see if the request of the student worked well. 
+Priority [1-5] | 1
+Source/Origin | students
+
+Identifier | FR-07
+-|-
+Claim | The system will enable an FPA to accept or deny a student
+Explanation | When a student has apply to a faculty, the FPA of the faculty have to accept or deny the student and have access to his documents, to read the motivation letter, be sure everything is ok.
+Verification method | Apply in a faculty with a test account and see if the FPA can accept or deny the student and see his documents.
+Priority [1-5] | 1
+Source/Origin | FPA
+
+Identifier | FR-08
+-|-
+Claim | The system will tell to a student if he has filled out all his documents
+Explanation | Before applying in a faculty, students have to fill all their documents(motivation letter, verification of ECTS and academic records). Students will not be able to apply for faculties if all their documents are not fill.
+Verification method | try apply to faculties with only 1 document fill.
+Priority [1-5] | 1
+Source/Origin | students
+
+
 
 
 
