@@ -14,6 +14,7 @@ This is a completly new solution because now, students will be able to register 
 * EOSM: European Office of Student Mobility 
 * OS: Operating System
 * API: Application Programming Interface
+* FR: Functional requirements
 
 ## 1.4 References
 
