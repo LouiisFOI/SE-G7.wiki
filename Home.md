@@ -1,7 +1,7 @@
 # 1 Introduction
 
 ## 1.1 Purpose
-The SRS document is intended for the future FPA of the software. It will be necessary for them to read this document and understand what they will be able to do and what they will not be able to do.
+The SRS document is intended for the future users and testers of the software. It will be necessary for them to read this document and understand what they will be able to do and what they will not be able to do.
 
 ## 1.2 Extent
 The solution addresses to student who wants to do erasmus and will have a software easy to use and to the Faculty Programme Administrators who will have all the informations at one place and not paper. 
@@ -82,11 +82,11 @@ Source/Origin | Students
 
 Identifier | FR-03
 -|-
-Claim | The system will enable students to create report
-Explanation | Students can have problems or just question about the software. They need a tool to make report and only FPA or administrators can read it and answer it.
-Verification method | Log in as a student and try to make a report. The FPA can read it and answer and the student can read the answer.
+Claim | The system will create CSV file of student data
+Explanation | The CSV files will be created with students data such as their country, their FPA... This data will be extracted from the system and use to conduct analysis.
+Verification method | get a file of all countries of the students who have applied to a faculty
 Priority [1-5] | 3
-Source/Origin | Student
+Source/Origin | FPA
 
 Identifier | FR-04
 -|-
