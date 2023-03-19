@@ -133,6 +133,8 @@ All the Functional requirements which are needed to make the software work (Prio
 The Functionnal requirements with priority 3, 4 or 5 will be implemented in future update of the software.
 
 # 4 Non-functional requirements
+* NFR-01 - The system will interact with the user via a graphical interface.
+* NFR-02 - The system will have instructions to help students fill documents.
 
 ## 4.1 Software layout 
 The software is intended to be use by not only people who are in computers so there must be a graphical interface for normal people. The software is made for professional purpose, so it must follow a formal/corporate graphical interface style.
@@ -148,5 +150,10 @@ There's no requirements.
 
 ## 4.5 Security and privacy
 The data of students must not be hacked. The FPA accounts need to be very secure and have to be well test during the test phase. Difficult password will be required.
+
+## 4.6 The rest 
+
+# 5
+![image](https://user-images.githubusercontent.com/126665299/226205764-2fd85f3f-b39e-44d1-b8cb-82a3b447431c.png)
 
 
