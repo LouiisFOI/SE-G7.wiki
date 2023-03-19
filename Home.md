@@ -7,11 +7,12 @@ The SRS document is intended for the future FPA of the software. It will be nece
 The solution addresses to student who wants to do erasmus and will have a software easy to use and to the Faculty Programme Administrators who will have all the informations at one place and not paper. The software name will be "School mobility" and will be at his first version when release : 1.0 .
 This is a completly new solution because now, students will be able to register on their computer, to change their data when they want, and avoid problems such as lose the registration paper. it will simplify the work of the FPA, they will now see the number of registered students for their faculty on the software, if students took enough ECTS, keep the documents online so less place use, find a student and his documents with a search bar...
 
-## 1.3Definitions, acronyms and abbreviations
+## 1.3 Definitions, acronyms and abbreviations
 
 * FPA: Faculty Programme Administrators
 * EOSM: European Office of Student Mobility 
 * OS: Operating System
+* API: Application Programming Interface
 
 ## 1.4 References
 
@@ -43,7 +44,7 @@ All document good | This function will tell if a student have gave all the docum
 ## 2.3 User characteristics
 There will be 3 types of roles:
 * ### Administrator 
--The administrator will have the permissions: see all students registered and their informations, see all university faculties, edit data
+-The administrator will have all the permissions: see all students registered and their informations, see all university faculties, edit data
 * ### FPA
 -The FPA will be able to see the students who applied in their university, their data, accept students or reject them
 * ### Students
@@ -52,4 +53,37 @@ There will be 3 types of roles:
 ## 2.4 Limitations 
 The software will need to work constantly, it will be needed to be host on a server which is constantly active. It's better if you can host yourself the server to avoid problems like have the informations steal. The software will need to work in all faculties so it has to work everywhere in the world.
 
-## Assumptions and dependency
+## 2.5 Assumptions and dependency
+The software will be independent of any API and will normally not be impacted by any exterior event.
+
+## 2.6 The rest
+
+# Functional requirements 
+
+Identifier | FR-01
+-|-
+Claim | the system will allow to show data information of a user
+Explanation | FPA must restrict access to sensitive data of the students ( personnal informations, faculty request documents). Only authorized persons( FPA and administrators) will be able to search for a student information
+Verification method | giving a search bar to FPA, search a student with his name or ID and have access to his data. Verify students don't have access to the search bar 
+Priority [1-5] | 1
+Source/Origin | FPA
+
+
+Identifier | FR-02
+-|-
+Claim | the system will allow a student to write his information
+Explanation | Students have to write their data before apply for a faculty. They need a tool to write their informations and sign the documents (motivation letter, university choice of student).
+Verification method | When students have entered their data, we will be enable to see it with the search bar. 
+Priority [1-5] | 1
+Source/Origin | Students
+
+Identifier | FR-03
+-|-
+Claim | The system will enable students to create report
+Explanation | Students 
+Verification method | 
+Priority [1-5] | 
+Source/Origin | 
+
+
+
