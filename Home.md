@@ -127,6 +127,22 @@ Verification method | try apply to faculties with only 1 document fill.
 Priority [1-5] | 1
 Source/Origin | students
 
+## 3.1 Dynamics of request realization
+All the Functional requirements which are needed to make the software work (Priority 1) will be add at the beginning of the software.
+The Functionnal requirements with priority 3, 4 or 5 will be implemented in future update of the software.
+
+# 4 Non-functional requirements
+
+## 4.1 Software layout 
+The software is intended to be use by not only people who are in computers so there must be a graphical interface for normal people. The software is made for professional purpose, so it must follow a formal/corporate graphical interface style.
+
+## 4.2 Usability of software 
+For every faculty in a different country, the software will need to be translate in the language of this country. Instructions to help students for filling the documents can be write at the top of the page of each documents.
+
+## 4.3 Software performance
+The system will need to support multiple connections at the same time, and store the data of all the students. There will be no need of big performance, but mostly place for data.
+
+## 4.4 Software execution and environment
 
 
 
